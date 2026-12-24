@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Security vulnerability
+    url: mailto:hej@golife.se
+    about: Please report security issues privately by email to hej@golife.se instead of opening a public issue.
+  - name: Contact GoLife
+    url: https://golife.se
+    about: Questions about GoLife and our products.
